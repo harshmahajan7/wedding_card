@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="You are invited to the wedding of Vidhi & Rohan - July 15, 2026 at Grand Heritage Palace, Udaipur.">
+    <title>Vidhi & Rohan | Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Kalam:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== GATE ENTRANCE ========== -->
+    <div id="gate-overlay" class="gate-overlay">
+        <div class="door door-left">
+            <div class="door-inner"></div>
+        </div>
+        <div class="door door-right">
+            <div class="door-inner"></div>
+        </div>
+        <div class="gate-center-card" id="gate-card">
+            <div class="gate-om">ॐ</div>
+            <p class="gate-sub">You are warmly invited to celebrate the wedding of</p>
+            <h1 class="gate-names">Vidhi <span>&</span> Rohan</h1>
+            <p class="gate-mantra">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ</p>
+            <button id="open-gate-btn" class="btn-open-gate">
+                <span>🪔 Open Invitation</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main id="main-content" class="hidden">
+
+        <!-- 1. GANESHA BLESSING -->
+        <section class="section-ganesha">
+            <div class="ganesha-inner">
+                <div class="ganesha-img-wrap">
+                    <img src="3.png" alt="Lord Ganesha" class="ganesha-img">
+                </div>
+                <div class="ganesha-text">
+                    <p class="mantra-line">॥ श्री गणेशाय नमः ॥</p>
+                    <h2 class="mantra-hindi">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।</h2>
+                    <h2 class="mantra-hindi">निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</h2>
+                    <p class="mantra-english">"O Lord Ganesha, bless our union and remove all obstacles."</p>
+                    <div class="divider-flowers">🌸 ✿ 🌸</div>
+                    <p class="tagline">With the blessings of the Almighty,<br>Two families joyfully invite you to celebrate</p>
+                    <h3 class="couple-tagline-names">Vidhi & Rohan's Wedding</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. HERO / SAVE THE DATE -->
+        <section class="section-hero" id="hero">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Save The Date</p>
+                <h1 class="hero-names">Vidhi <span class="hero-amp">&</span> Rohan</h1>
+                <p class="hero-date-text">Wednesday, 15 July 2026</p>
+                <p class="hero-venue">Grand Heritage Palace, Udaipur, Rajasthan</p>
+                <div class="divider-gold"><span>❋</span></div>
+                <!-- COUNTDOWN -->
+                <p class="countdown-label">Counting down to forever...</p>
+                <div class="countdown-wrap" id="countdown">
+                    <div class="cd-block">
+                        <span class="cd-num" id="days">00</span>
+                        <span class="cd-label">Days</span>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-block">
+                        <span class="cd-num" id="hours">00</span>
+                        <span class="cd-label">Hours</span>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-block">
+                        <span class="cd-num" id="minutes">00</span>
+                        <span class="cd-label">Mins</span>
+                    </div>
+                    <div class="cd-sep">:</div>
+                    <div class="cd-block">
+                        <span class="cd-num" id="seconds">00</span>
+                        <span class="cd-label">Secs</span>
+                    </div>
+                </div>
+                <p class="hero-quote">"A successful marriage requires falling in love many times, always with the same person."</p>
+            </div>
+        </section>
+
+        <!-- 3. SCRATCH CARD -->
+        <section class="section-scratch">
+            <div class="scratch-section-inner">
+                <h2 class="sec-title">A Little Surprise</h2>
+                <p class="sec-subtitle">"Love is the greatest adventure." — Scratch to reveal the <strong>venue!</strong></p>
+                <div class="scratch-card-wrap">
+                    <div class="scratch-reveal-content" id="scratch-reveal">
+                        <div class="reveal-icon">🏰</div>
+                        <h3>Grand Heritage Palace</h3>
+                        <p>Udaipur, Rajasthan</p>
+                        <p class="reveal-date">15 July 2026</p>
+                    </div>
+                    <canvas id="scratch-canvas" width="340" height="180"></canvas>
+                </div>
+                <p class="scratch-hint">👆 Scratch the card with your finger or mouse</p>
+            </div>
+        </section>
+
+        <!-- 4. EVENTS TIMELINE -->
+        <section class="section-events">
+            <div class="events-header">
+                <h2 class="sec-title light">The Sacred Journey</h2>
+                <p class="sec-subtitle light">Each ceremony is a step towards a lifetime of love</p>
+                <div class="divider-flowers">🌸 ✿ 🌸</div>
+            </div>
+
+            <div class="events-grid">
+
+                <!-- ROKA -->
+                <div class="event-card reveal-on-scroll">
+                    <div class="event-img-wrap">
+                        <img src="img_roka.png" alt="Roka Ceremony Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-roka">
+                        <span class="event-tag">01</span>
+                        <h3>Roka Ceremony</h3>
+                        <p class="event-hindi">आज दो परिवारों का मिलन हो रहा है ❤️</p>
+                        <p class="event-date">📅 July 10, 2026 &nbsp;|&nbsp; 11:00 AM</p>
+                        <p class="event-desc">The auspicious formal engagement and blessing ceremony where two families come together for the first time.</p>
+                    </div>
+                </div>
+
+                <!-- MEHENDI -->
+                <div class="event-card reveal-on-scroll reverse">
+                    <div class="event-img-wrap">
+                        <img src="img_mehendi.png" alt="Mehendi Ceremony Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-mehendi">
+                        <span class="event-tag">02</span>
+                        <h3>Mehendi Night</h3>
+                        <p class="event-hindi">मेहंदी की खुशबू, मोहब्बत की सौगात 🌿</p>
+                        <p class="event-date">📅 July 12, 2026 &nbsp;|&nbsp; 4:00 PM</p>
+                        <p class="event-desc">"Love is in the air, and henna is on the hands." A night of colour, music, and beautiful henna art.</p>
+                    </div>
+                </div>
+
+                <!-- SANGEET -->
+                <div class="event-card reveal-on-scroll">
+                    <div class="event-img-wrap">
+                        <img src="img_sangeet.png" alt="Sangeet Night Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-sangeet">
+                        <span class="event-tag">03</span>
+                        <h3>Sangeet Sandhya</h3>
+                        <p class="event-hindi">नाचो, गाओ, खुशियाँ मनाओ! 🎵</p>
+                        <p class="event-date">📅 July 13, 2026 &nbsp;|&nbsp; 7:00 PM</p>
+                        <p class="event-desc">"Dance to the rhythm of our love." An electrifying night of music, dance performances, and celebration.</p>
+                    </div>
+                </div>
+
+                <!-- HALDI -->
+                <div class="event-card reveal-on-scroll reverse">
+                    <div class="event-img-wrap">
+                        <img src="img_haldi.png" alt="Haldi Ceremony Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-haldi">
+                        <span class="event-tag">04</span>
+                        <h3>Pavitra Haldi</h3>
+                        <p class="event-hindi">हल्दी की रंगत, खुशियों की उमंग 💛</p>
+                        <p class="event-date">📅 July 14, 2026 &nbsp;|&nbsp; 10:00 AM</p>
+                        <p class="event-desc">The golden glow ceremony — turmeric applied with love and laughter to bless the bride and groom.</p>
+                    </div>
+                </div>
+
+                <!-- WEDDING -->
+                <div class="event-card reveal-on-scroll">
+                    <div class="event-img-wrap">
+                        <img src="img_wedding.png" alt="Grand Wedding Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-wedding">
+                        <span class="event-tag">05</span>
+                        <h3>The Grand Wedding</h3>
+                        <p class="event-hindi">सात फेरों के संग, अटूट बंधन 🔥</p>
+                        <p class="event-date">📅 July 15, 2026 &nbsp;|&nbsp; 5:00 PM Onwards</p>
+                        <p class="event-desc">Baraat • Varmala • Kanyadaan • Saat Phere • Vidaai — the sacred rituals that unite two souls forever.</p>
+                    </div>
+                </div>
+
+                <!-- RECEPTION -->
+                <div class="event-card reveal-on-scroll reverse">
+                    <div class="event-img-wrap">
+                        <img src="2.png" alt="Reception Invitation Card" class="event-card-img">
+                    </div>
+                    <div class="event-info event-reception">
+                        <span class="event-tag">06</span>
+                        <h3>The Grand Reception</h3>
+                        <p class="event-hindi">नयी शुरुआत, नयी सुबह ✨</p>
+                        <p class="event-date">📅 July 16, 2026 &nbsp;|&nbsp; 8:00 PM</p>
+                        <p class="event-desc">"The beginning of our forever." Join us as we celebrate the start of a beautiful new chapter together.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. MAP -->
+        <section class="section-map">
+            <h2 class="sec-title">Venue & Location</h2>
+            <p class="sec-subtitle">Grand Heritage Palace, Udaipur, Rajasthan 313001</p>
+            <div class="map-wrap">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3628.8!2d73.682!3d24.5854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3967e597c28d971f%3A0xa47b07b5fa38cf8c!2sUdaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1710000000000"
+                    width="100%" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="directions-btn-wrap">
+                <a href="https://maps.google.com/?q=Udaipur+Rajasthan" target="_blank" class="btn-directions">📍 Get Directions</a>
+            </div>
+        </section>
+
+        <!-- 6. RSVP -->
+        <section class="section-rsvp">
+            <div class="rsvp-inner">
+                <div class="rsvp-header">
+                    <h2 class="sec-title light">Confirm Your Presence</h2>
+                    <p class="sec-subtitle light">"Your presence is our greatest gift." Please let us know you are coming.</p>
+                    <div class="divider-flowers">🌸 ✿ 🌸</div>
+                </div>
+                <form id="rsvp-form" class="rsvp-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rsvp-name">Full Name *</label>
+                            <input type="text" id="rsvp-name" name="name" placeholder="e.g. Priya Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="rsvp-email">Email Address *</label>
+                            <input type="email" id="rsvp-email" name="email" placeholder="e.g. priya@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="rsvp-members">Number of Guests *</label>
+                        <input type="number" id="rsvp-members" name="members" placeholder="How many guests joining you?" min="1" max="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Events You Will Attend</label>
+                        <div class="events-check-grid">
+                            <label class="check-item roka-check"><input type="checkbox" name="events" value="Roka"><span>🙏 Roka</span></label>
+                            <label class="check-item mehendi-check"><input type="checkbox" name="events" value="Mehendi"><span>🌿 Mehendi</span></label>
+                            <label class="check-item sangeet-check"><input type="checkbox" name="events" value="Sangeet"><span>🎵 Sangeet</span></label>
+                            <label class="check-item haldi-check"><input type="checkbox" name="events" value="Haldi"><span>💛 Haldi</span></label>
+                            <label class="check-item wedding-check"><input type="checkbox" name="events" value="Wedding"><span>💍 Wedding</span></label>
+                            <label class="check-item reception-check"><input type="checkbox" name="events" value="Reception"><span>✨ Reception</span></label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="rsvp-message">Your Message for the Couple</label>
+                        <textarea id="rsvp-message" name="message" rows="4" placeholder="Write your warm wishes here..."></textarea>
+                    </div>
+                    <div class="form-submit-wrap">
+                        <button type="submit" id="submit-btn" class="btn-submit">
+                            🎊 Send Love & Confirm RSVP
+                        </button>
+                    </div>
+                </form>
+                <div id="form-success" class="form-success hidden">
+                    <div class="success-icon">🎉</div>
+                    <h3>धन्यवाद! (Thank You!)</h3>
+                    <p>We are so excited to celebrate with you.<br>See you at the wedding! 💕</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-names">Vidhi & Rohan</div>
+            <p class="footer-date">15 July 2026</p>
+            <p class="footer-mantra">जिंदगी के इस सफर में, दो दिल एक हो जाते हैं।</p>
+            <p class="footer-copy">Made with ❤️ & Blessings for the most beautiful wedding</p>
+        </footer>
+
+    </main><!-- /main-content -->
+
+    <script src="script.js"></script>
+</body>
+</html>
